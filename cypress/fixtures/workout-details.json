@@ -1,0 +1,102 @@
+{
+  "1": {
+    "id": "1",
+    "description": "Entrenamiento cardiovascular ideal para hacer en casa. Mejora tu resistencia y quema calorías.",
+    "calories": 220,
+    "exercises": [
+      {
+        "name": "Rodillas arriba",
+        "sets": 3,
+        "reps": null,
+        "durationSeconds": 45
+      },
+      {
+        "name": "Jumping Jacks",
+        "sets": 3,
+        "reps": null,
+        "durationSeconds": 45
+      },
+      {
+        "name": "Escaladores",
+        "sets": 3,
+        "reps": null,
+        "durationSeconds": 45
+      }
+    ]
+  },
+  "2": {
+    "id": "2",
+    "description": "Entrenamiento completo para trabajar todos los grupos musculares.",
+    "calories": 300,
+    "exercises": [
+      {
+        "name": "Sentadillas",
+        "sets": 3,
+        "reps": 15,
+        "durationSeconds": null
+      },
+      {
+        "name": "Flexiones",
+        "sets": 3,
+        "reps": 12,
+        "durationSeconds": null
+      },
+      {
+        "name": "Zancadas",
+        "sets": 3,
+        "reps": 12,
+        "durationSeconds": null
+      }
+    ]
+  },
+  "3": {
+    "id": "3",
+    "description": "Rutina suave de estiramientos para soltar la tensión y ganar movilidad.",
+    "calories": 120,
+    "exercises": [
+      {
+        "name": "Estiramiento de isquiotibiales",
+        "sets": 2,
+        "reps": null,
+        "durationSeconds": 40
+      },
+      {
+        "name": "Postura del niño",
+        "sets": 2,
+        "reps": null,
+        "durationSeconds": 60
+      },
+      {
+        "name": "Torsión de columna",
+        "sets": 2,
+        "reps": null,
+        "durationSeconds": 40
+      }
+    ]
+  },
+  "4": {
+    "id": "4",
+    "description": "Intervalos de alta intensidad para quemar calorías en poco tiempo.",
+    "calories": 180,
+    "exercises": [
+      {
+        "name": "Burpees",
+        "sets": 4,
+        "reps": 10,
+        "durationSeconds": null
+      },
+      {
+        "name": "Sentadillas con salto",
+        "sets": 4,
+        "reps": 12,
+        "durationSeconds": null
+      },
+      {
+        "name": "Plancha dinámica",
+        "sets": 4,
+        "reps": null,
+        "durationSeconds": 30
+      }
+    ]
+  }
+}

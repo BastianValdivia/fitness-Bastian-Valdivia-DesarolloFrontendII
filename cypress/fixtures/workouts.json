@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "Cardio Fitness",
+    "duration": 20,
+    "category": "cardio"
+  },
+  {
+    "id": "2",
+    "title": "Fuerza Total",
+    "duration": 30,
+    "category": "fuerza"
+  },
+  {
+    "id": "3",
+    "title": "Flexibilidad Avanzada",
+    "duration": 15,
+    "category": "flexibilidad"
+  },
+  {
+    "id": "4",
+    "title": "HIIT Express",
+    "duration": 15,
+    "category": "hiit"
+  }
+]
